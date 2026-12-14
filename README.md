@@ -106,7 +106,10 @@ https://github.com/user-attachments/assets/4c2f2f42-d5f2-4236-8a27-a4a239dd8286
 - [`src/`](lab6-multicycle-mips/src/): Multi-cycle MIPS RTL (`mips`, `controller`, `maindec` FSM, `datapath`, `dp_fetch`, `dp_mem`, `dp_rtype`, unified `mem`).
 - [`fpga/`](lab6-multicycle-mips/fpga/), [`prog/`](lab6-multicycle-mips/prog/), [`tb/`](lab6-multicycle-mips/tb/): FPGA wrappers, MIPS assembly programs + `asm.py`, and testbenches (`run_lab.sh`).
 
-<!-- ### Demo (Add photos/videos later) -->
+### Demo
+
+![DE2-115 Lab 6 Board Demo](lab6-multicycle-mips/images/de2_115_lab0_board.jpg)
+![ALU Testbench Waveform](lab6-multicycle-mips/images/tb_alu_waveform.png)
 
 ---
 
