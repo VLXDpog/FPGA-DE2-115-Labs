@@ -43,7 +43,7 @@ module lab8_top #(parameter PROG0  = "memfile.dat",
   key_pulse kp0 (.clk(clk), .rst_n(1'b1), .key_n(KEY[0]), .pulse(step), .pressed(pressed0));
   tick_gen #(.N(N_SLOW)) ts (.clk(clk), .rst_n(~reset), .tick(tick_slow));
   tick_gen #(.N(N_FAST)) tf (.clk(clk), .rst_n(~reset), .tick(tick_fast));
-  // TODO: wire en = ... (step mode: step; run mode: tick_slow or tick_fast; never during reset)
+  wire en = ~reset & (SW[17] ? (SW[16] ? tick_fast : tick_slow) : step);
 
   // ---- the processor and its memories ---------------------------------------
   wire [31:0] pc, instr, instr0, instr1, dataadr, writedata, readdata, regval, memval;
@@ -77,8 +77,16 @@ module lab8_top #(parameter PROG0  = "memfile.dat",
   // ---- display multiplexer and 8 hex digits ---------------------------------
   reg [31:0] show;
   always @(*)
-    // TODO: display multiplexer: case (SW[15:13]) choosing pc, instr, dataadr, writedata,
-    // TODO: regval, memval, count, readdata (Table 21)
+    case (SW[15:13])
+      3'b000: show = pc;
+      3'b001: show = instr;
+      3'b010: show = dataadr;
+      3'b011: show = writedata;
+      3'b100: show = regval;
+      3'b101: show = memval;
+      3'b110: show = count;
+      3'b111: show = readdata;
+    endcase
   hex7seg h0 (.hex(show[3:0]),   .seg(HEX0));
   hex7seg h1 (.hex(show[7:4]),   .seg(HEX1));
   hex7seg h2 (.hex(show[11:8]),  .seg(HEX2));
