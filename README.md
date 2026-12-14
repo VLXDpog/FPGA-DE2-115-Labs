@@ -65,6 +65,7 @@ https://github.com/user-attachments/assets/4c2f2f42-d5f2-4236-8a27-a4a239dd8286
 <!-- ![RTL Viewer](lab1-combinational-circuits/images/rtl_viewer.png) -->
 
 ![Lab 1 Ex 2 Half Adder Waveform](lab1-combinational-circuits/images/tb_lab1ex2_waveform.png)
+![Lab 1 Ex 3 Full Adder Waveform](lab1-combinational-circuits/images/tb_lab1ex3_waveform.png)
 
 ---
 
