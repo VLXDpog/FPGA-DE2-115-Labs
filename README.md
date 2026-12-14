@@ -110,6 +110,8 @@ https://github.com/user-attachments/assets/4c2f2f42-d5f2-4236-8a27-a4a239dd8286
 
 ![DE2-115 Lab 6 Board Demo](lab6-multicycle-mips/images/de2_115_lab0_board.jpg)
 ![ALU Testbench Waveform](lab6-multicycle-mips/images/tb_alu_waveform.png)
+![Controller FSM Waveform](lab6-multicycle-mips/images/tb_controller_waveform.png)
+![Full Datapath Waveform](lab6-multicycle-mips/images/tb_dp_full_waveform.jpg)
 
 ---
 
