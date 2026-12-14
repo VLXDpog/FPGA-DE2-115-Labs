@@ -64,6 +64,8 @@ https://github.com/user-attachments/assets/4c2f2f42-d5f2-4236-8a27-a4a239dd8286
 <!-- ![4-bit adder running on DE2-115](lab1-combinational-circuits/images/adder_board.jpg) -->
 <!-- ![RTL Viewer](lab1-combinational-circuits/images/rtl_viewer.png) -->
 
+![Lab 1 Ex 2 Half Adder Waveform](lab1-combinational-circuits/images/tb_lab1ex2_waveform.png)
+
 ---
 
 ## Lab 2 – 7-Segment Decoder & 4-Bit ALU
