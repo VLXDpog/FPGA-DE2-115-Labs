@@ -90,6 +90,10 @@ https://github.com/user-attachments/assets/4c2f2f42-d5f2-4236-8a27-a4a239dd8286
 - [`tb/`](lab3-gate-level-primitives/tb/): 58 self-checking testbenches.
 - Run simulations with Icarus Verilog via [`run.sh`](lab3-gate-level-primitives/run.sh) (see [`README.txt`](lab3-gate-level-primitives/README.txt)).
 
+### Demo
+
+![Lab 3 B5a 4-Bit Ripple-Carry Adder Waveform](lab3-gate-level-primitives/images/tb_B5a_waveform.png)
+
 ---
 
 ## Lab 4 – MIPS Building Blocks
