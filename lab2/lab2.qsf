@@ -43,8 +43,6 @@ set_global_assignment -name TOP_LEVEL_ENTITY lab2_ex1
 set_global_assignment -name ORIGINAL_QUARTUS_VERSION 20.1.1
 set_global_assignment -name PROJECT_CREATION_TIME_DATE "16:32:21  NOVEMBER 05, 2026"
 set_global_assignment -name LAST_QUARTUS_VERSION "20.1.1 Lite Edition"
-set_global_assignment -name VHDL_FILE lab2_ex1.vhd
-set_global_assignment -name VERILOG_FILE lab2.v
 set_global_assignment -name VERILOG_FILE lab2_ex1.v
 set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
 set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
