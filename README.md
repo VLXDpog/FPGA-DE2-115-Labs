@@ -66,6 +66,8 @@ https://github.com/user-attachments/assets/4c2f2f42-d5f2-4236-8a27-a4a239dd8286
 
 ![Lab 1 Ex 2 Half Adder Waveform](lab1-combinational-circuits/images/tb_lab1ex2_waveform.png)
 ![Lab 1 Ex 3 Full Adder Waveform](lab1-combinational-circuits/images/tb_lab1ex3_waveform.png)
+![Lab 1 Ex 4 4-Bit Adder Waveform](lab1-combinational-circuits/images/tb_lab1ex4_waveform.png)
+![Lab 1 Ex 5 2:1 MUX Waveform](lab1-combinational-circuits/images/tb_lab1ex5_waveform.png)
 
 ---
 
@@ -75,7 +77,10 @@ https://github.com/user-attachments/assets/4c2f2f42-d5f2-4236-8a27-a4a239dd8286
 - [`lab2_ex2.v`](lab2/lab2_ex2.v): 4-bit ALU (`alu4`) with `c` (carry), `v` (overflow), `z` (zero), and `n` (negative) flags.
 - Quartus project: [`lab2.qpf`](lab2/lab2.qpf), [`lab2.qsf`](lab2/lab2.qsf), [`DE2_115_pins.qsf`](lab2/DE2_115_pins.qsf), [`lab2.sdc`](lab2/lab2.sdc).
 
-<!-- ### Demo (Add photos/videos later) -->
+### Demo
+
+![Lab 2 Ex 1 7-Segment Decoder Waveform](lab2/images/tb_lab2_ex1_waveform.jpg)
+![Lab 2 Ex 2 4-Bit ALU Waveform](lab2/images/tb_lab2_ex2_waveform.jpg)
 
 ---
 
