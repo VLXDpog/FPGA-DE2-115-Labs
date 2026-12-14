@@ -79,6 +79,17 @@ https://github.com/user-attachments/assets/4c2f2f42-d5f2-4236-8a27-a4a239dd8286
 
 ### Demo
 
+**Ex 1 – 7-Segment Decoder on DE2-115:** `HEX7..HEX4` displays Student ID `4007`, `HEX3..HEX0` displays `2026` from `SW[15:0]`:
+
+![Lab 2 Ex 1 7-Segment Board Demo](lab2/images/lab2_ex1_board_demo.jpg)
+
+**Ex 2 – 4-Bit ALU on DE2-115 (`HEX6=a`, `HEX4=b`, `HEX2=op`, `HEX0=y`, `LEDG[3:0]={N,V,C,Z}`):**
+- `op = 0 (ADD)`: `9 + 0 = 9`
+- `op = 2 (AND)`: `1 & 1 = 1`
+- `op = 4 (XOR)`: `1 ^ 1 = 0` (`LEDG[0]` Zero flag ON)
+
+![Lab 2 Ex 2 4-Bit ALU Board Demo](lab2/images/lab2_ex2_board_demo.gif)
+
 ![Lab 2 Ex 1 7-Segment Decoder Waveform](lab2/images/tb_lab2_ex1_waveform.jpg)
 ![Lab 2 Ex 2 4-Bit ALU Waveform](lab2/images/tb_lab2_ex2_waveform.jpg)
 
