@@ -13,11 +13,11 @@ MIPS Single-Cycle & Multi-Cycle CPU · Pin assignment · FPGA synthesis & progra
 | Lab | Topic | Status |
 |-----|-------|--------|
 | [Lab 1](lab1-combinational-circuits/) | Combinational circuits: half adder, full adder, 4-bit ripple-carry adder, 2:1 MUX | ✅ Done |
-| [Lab 2](lab2/) | 7-segment decoder (`hex7seg`) & 4-bit ALU with carry/overflow/zero/negative flags | ✅ Code uploaded (📸 Demo TBD) |
-| [Lab 3](lab3-gate-level-primitives/) | Gate-level primitives & structural design (58 exercises + testbenches: gates, adders, MUX, decoders, sequential) | ✅ Code uploaded |
-| [Lab 4](lab4-mips-building-blocks/) | MIPS processor building blocks: ALU, register file, memories, fetch unit, board wrapper & testbenches | ✅ Code uploaded (📸 Demo TBD) |
-| [Lab 5](lab5-single-cycle-mips/) | Single-Cycle MIPS processor (`mips`, `controller`, `datapath`, `alu`, DE2-115 board wrapper & testbenches) | ✅ Code uploaded (📸 Demo TBD) |
-| [Lab 6](lab6-multicycle-mips/) | Multi-Cycle MIPS processor (`maindec` FSM, `datapath`, `mem`, debug wrappers, assembler & testbenches) | ✅ Code uploaded (📸 Demo TBD) |
+| [Lab 2](lab2/) | 7-segment decoder (`hex7seg`) & 4-bit ALU with carry/overflow/zero/negative flags | ✅ Done |
+| [Lab 3](lab3-gate-level-primitives/) | Gate-level primitives & structural design (58 exercises + testbenches: gates, adders, MUX, decoders, sequential) | ✅ Done |
+| [Lab 4](lab4-mips-building-blocks/) | MIPS processor building blocks: ALU, register file, memories, fetch unit, board wrapper & testbenches | ✅ Done |
+| [Lab 5](lab5-single-cycle-mips/) | Single-Cycle MIPS processor (`mips`, `controller`, `datapath`, `alu`, DE2-115 board wrapper & testbenches) | ✅ Done |
+| [Lab 6](lab6-multicycle-mips/) | Multi-Cycle MIPS processor (`maindec` FSM, `datapath`, `mem`, debug wrappers, assembler & testbenches) | ✅ Done |
 
 ---
 
