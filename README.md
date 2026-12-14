@@ -123,7 +123,9 @@ https://github.com/user-attachments/assets/4c2f2f42-d5f2-4236-8a27-a4a239dd8286
 - [`fpga/`](lab7-pipelined-mips/fpga/): DE2-115 FPGA wrapper (`top_de2_115.v`, `de2_115.qsf`, `de2_115.sdc`, `debounce.v`, `hex7seg.v`).
 - [`tb/`](lab7-pipelined-mips/tb/) & [`prog/`](lab7-pipelined-mips/prog/): Self-checking `tb_top.v` running `memfile.dat` (`PASS` in 23 cycles: `mem[84] <= 7`).
 
-<!-- ### Demo (Add photos/videos later) -->
+### Demo
+
+![5-Stage Pipelined MIPS Waveform](lab7-pipelined-mips/images/tb_top_waveform.png)
 
 ---
 
