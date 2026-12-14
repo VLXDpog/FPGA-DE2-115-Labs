@@ -1,10 +1,10 @@
 # FPGA Digital System Design Labs – Terasic DE2-115
 
-Hands-on digital design labs written in **Verilog HDL**, synthesized with **Intel Quartus Prime 20.1 Lite**
-and verified on real hardware: the **Terasic DE2-115** board (Cyclone IV E `EP4CE115F29C7`).
+Hands-on digital design labs written in **Verilog HDL**, synthesized with **Intel Quartus Prime 20.1 Lite**,
+simulated with **Icarus Verilog**, and verified on the **Terasic DE2-115** board (Cyclone IV E `EP4CE115F29C7`).
 
-**Skills:** Verilog HDL · RTL design · Dataflow / Behavioral / Structural modeling · Hierarchical design ·
-Pin assignment · FPGA synthesis & programming · Icarus Verilog
+**Skills:** Verilog HDL · RTL design · Gate-level & behavioral modeling · Hierarchical design ·
+MIPS Single-Cycle & Multi-Cycle CPU · Pin assignment · FPGA synthesis & programming · Icarus Verilog
 
 ---
 
@@ -13,7 +13,11 @@ Pin assignment · FPGA synthesis & programming · Icarus Verilog
 | Lab | Topic | Status |
 |-----|-------|--------|
 | [Lab 1](lab1-combinational-circuits/) | Combinational circuits: half adder, full adder, 4-bit ripple-carry adder, 2:1 MUX | ✅ Done |
-| Lab 2 | 7-segment decoder, ALU with flags, flip-flops, BCD counters / stopwatch, shift registers & LFSR, mixed Verilog/VHDL | 🚧 In progress |
+| [Lab 2](lab2/) | 7-segment decoder (`hex7seg`) & 4-bit ALU with carry/overflow/zero/negative flags | ✅ Code uploaded (📸 Demo TBD) |
+| [Lab 3](lab3-gate-level-primitives/) | Gate-level primitives & structural design (58 exercises + testbenches: gates, adders, MUX, decoders, sequential) | ✅ Code uploaded |
+| [Lab 4](lab4-mips-building-blocks/) | MIPS processor building blocks: ALU, register file, memories, fetch unit, board wrapper & testbenches | ✅ Code uploaded (📸 Demo TBD) |
+| [Lab 5](lab5-single-cycle-mips/) | Single-Cycle MIPS processor (`mips`, `controller`, `datapath`, `alu`, DE2-115 board wrapper & testbenches) | ✅ Code uploaded (📸 Demo TBD) |
+| [Lab 6](lab6-multicycle-mips/) | Multi-Cycle MIPS processor (`maindec` FSM, `datapath`, `mem`, debug wrappers, assembler & testbenches) | ✅ Code uploaded (📸 Demo TBD) |
 
 ---
 
@@ -56,22 +60,62 @@ Exercise 5
 
 https://github.com/user-attachments/assets/4c2f2f42-d5f2-4236-8a27-a4a239dd8286
 
-
-
-<!--  -->
 <!-- ![4-bit adder running on DE2-115](lab1-combinational-circuits/images/adder_board.jpg) -->
 <!-- ![RTL Viewer](lab1-combinational-circuits/images/rtl_viewer.png) -->
 
 ---
 
-## How to run
+## Lab 2 – 7-Segment Decoder & 4-Bit ALU
 
-1. Open `lab1-combinational-circuits/lab1.qpf` in Quartus Prime.
-2. Choose the experiment: **Assignments → Settings → General → Top-level entity** (`lab1ex2` … `lab1ex5`).
+- [`lab2_ex1.v`](lab2/lab2_ex1.v): Hex-to-7-segment decoder (`hex7seg`) and multi-digit display mapping on DE2-115.
+- [`lab2_ex2.v`](lab2/lab2_ex2.v): 4-bit ALU (`alu4`) with `c` (carry), `v` (overflow), `z` (zero), and `n` (negative) flags.
+- Quartus project: [`lab2.qpf`](lab2/lab2.qpf), [`lab2.qsf`](lab2/lab2.qsf), [`DE2_115_pins.qsf`](lab2/DE2_115_pins.qsf), [`lab2.sdc`](lab2/lab2.sdc).
+
+<!-- ### Demo (Add photos/videos later) -->
+
+---
+
+## Lab 3 – Gate-Level Primitives & Structural Design
+
+- [`design/`](lab3-gate-level-primitives/design/): Gate-level Verilog modules (`A1`–`G2`) built using Verilog primitives and hierarchical instantiation.
+- [`tb/`](lab3-gate-level-primitives/tb/): 58 self-checking testbenches.
+- Run simulations with Icarus Verilog via [`run.sh`](lab3-gate-level-primitives/run.sh) (see [`README.txt`](lab3-gate-level-primitives/README.txt)).
+
+---
+
+## Lab 4 – MIPS Building Blocks
+
+- [`rtl/`](lab4-mips-building-blocks/rtl/): Core datapath components (`adder`, `alu`, `regfile`, `imem`, `dmem`, `fetch`, `flopr`, `flopenr`, `mux2`, `signext`, `sl2`).
+- [`board/`](lab4-mips-building-blocks/board/) & [`tb/`](lab4-mips-building-blocks/tb/): DE2-115 board wrapper and unit testbenches (see [`README.txt`](lab4-mips-building-blocks/README.txt)).
+
+<!-- ### Demo (Add photos/videos later) -->
+
+---
+
+## Lab 5 – Single-Cycle MIPS Processor
+
+- [`rtl/`](lab5-single-cycle-mips/rtl/): Full single-cycle MIPS CPU (`mips`, `controller`, `maindec`, `aludec`, `datapath`, memories, `top`).
+- [`exp6/`](lab5-single-cycle-mips/exp6/), [`board/`](lab5-single-cycle-mips/board/), [`tb/`](lab5-single-cycle-mips/tb/): Extended instructions, DE2-115 board integration, and testbenches (see [`README.txt`](lab5-single-cycle-mips/README.txt)).
+
+<!-- ### Demo (Add photos/videos later) -->
+
+---
+
+## Lab 6 – Multi-Cycle MIPS Processor
+
+- [`src/`](lab6-multicycle-mips/src/): Multi-cycle MIPS RTL (`mips`, `controller`, `maindec` FSM, `datapath`, `dp_fetch`, `dp_mem`, `dp_rtype`, unified `mem`).
+- [`fpga/`](lab6-multicycle-mips/fpga/), [`prog/`](lab6-multicycle-mips/prog/), [`tb/`](lab6-multicycle-mips/tb/): FPGA wrappers, MIPS assembly programs + `asm.py`, and testbenches (`run_lab.sh`).
+
+<!-- ### Demo (Add photos/videos later) -->
+
+---
+
+## How to run (Quartus Prime)
+
+1. Open the lab's `.qpf` project in **Intel Quartus Prime** (e.g. `lab1-combinational-circuits/lab1.qpf` or `lab2/lab2.qpf`).
+2. Choose the **Top-level entity** under **Assignments → Settings → General**.
 3. **Processing → Start Compilation**.
-4. **Tools → Programmer** → load `output_files/lab1.sof` → **Start**.
-
-Pin assignments for the DE2-115 are included in `lab1.qsf`.
+4. **Tools → Programmer** → load `output_files/*.sof` → **Start**.
 
 ---
 
