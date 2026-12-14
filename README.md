@@ -101,7 +101,9 @@ https://github.com/user-attachments/assets/4c2f2f42-d5f2-4236-8a27-a4a239dd8286
 - [`rtl/`](lab4-mips-building-blocks/rtl/): Core datapath components (`adder`, `alu`, `regfile`, `imem`, `dmem`, `fetch`, `flopr`, `flopenr`, `mux2`, `signext`, `sl2`).
 - [`board/`](lab4-mips-building-blocks/board/) & [`tb/`](lab4-mips-building-blocks/tb/): DE2-115 board wrapper and unit testbenches (see [`README.txt`](lab4-mips-building-blocks/README.txt)).
 
-<!-- ### Demo (Add photos/videos later) -->
+### Demo
+
+![Lab 4 MIPS ALU Waveform](lab4-mips-building-blocks/images/tb_alu_waveform.png)
 
 ---
 
@@ -110,7 +112,9 @@ https://github.com/user-attachments/assets/4c2f2f42-d5f2-4236-8a27-a4a239dd8286
 - [`rtl/`](lab5-single-cycle-mips/rtl/): Full single-cycle MIPS CPU (`mips`, `controller`, `maindec`, `aludec`, `datapath`, memories, `top`).
 - [`exp6/`](lab5-single-cycle-mips/exp6/), [`board/`](lab5-single-cycle-mips/board/), [`tb/`](lab5-single-cycle-mips/tb/): Extended instructions, DE2-115 board integration, and testbenches (see [`README.txt`](lab5-single-cycle-mips/README.txt)).
 
-<!-- ### Demo (Add photos/videos later) -->
+### Demo
+
+![Lab 5 Single-Cycle MIPS Waveform](lab5-single-cycle-mips/images/tb_top_waveform.jpg)
 
 ---
 
