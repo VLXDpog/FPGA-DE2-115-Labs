@@ -19,6 +19,11 @@ greybox_tmp/
 # Simulation
 *.vvp
 *.vcd
+work/
+sim/
+vsim.wlf
+transcript
+*_description.txt
 
 # OS
 Thumbs.db

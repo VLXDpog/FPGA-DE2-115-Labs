@@ -6,8 +6,17 @@
 module lab4_e10_top (input CLOCK_50, input [3:0] KEY, input [17:0] SW,
            output [17:0] LEDR, output [8:0] LEDG,
            output [6:0] HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, HEX6, HEX7);
-  // TODO: write the body of this top level from the comment above and Figure 15 of the manual.
-  //       It must drive LEDR, LEDG and the 32-bit wire 'show' (or the name used below) for the displays.
+  wire        exec_pulse, load_pulse, zero;
+  wire [31:0] srca, srcb, aluout, rdval;
+  key_pulse kp0 (.clk(CLOCK_50), .rst_n(1'b1), .key_n(KEY[0]), .pulse(exec_pulse), .pressed());
+  key_pulse kp2 (.clk(CLOCK_50), .rst_n(1'b1), .key_n(KEY[2]), .pulse(load_pulse), .pressed());
+  rtype_dp dp (.clk(CLOCK_50), .we(exec_pulse | load_pulse), .load(load_pulse),
+               .rs(SW[9:5]), .rt(SW[4:0]), .rd(SW[14:10]), .alucontrol(SW[17:15]),
+               .imm({22'b0, SW[9:0]}), .srca(srca), .srcb(srcb), .aluout(aluout),
+               .rdval(rdval), .zero(zero));
+  wire [31:0] show = {rdval[15:0], aluout[15:0]};
+  assign LEDR = SW;
+  assign LEDG = {8'b0, zero};
   // ---- eight hex displays: HEX7 (left) ... HEX0 (right) show the 32-bit value show
   hex7seg h7 (.hex(show[31:28]), .seg(HEX7));  hex7seg h6 (.hex(show[27:24]), .seg(HEX6));
   hex7seg h5 (.hex(show[23:20]), .seg(HEX5));  hex7seg h4 (.hex(show[19:16]), .seg(HEX4));

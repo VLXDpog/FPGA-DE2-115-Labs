@@ -31,8 +31,6 @@ set_global_assignment -name VERILOG_FILE src/top.v
 # Pins that the chosen top does not use only give a warning.
 set_global_assignment -name FAMILY "Cyclone IV E"
 set_global_assignment -name DEVICE EP4CE115F29C7
-set_global_assignment -name TOP_LEVEL_ENTITY top_de2_115_lab
-set_global_assignment -name SDC_FILE de2_115.sdc
 set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
 
 set_location_assignment PIN_Y2 -to CLOCK_50
